@@ -11,3 +11,9 @@
 | [IMDb Dataset of 50K Movie Reviews](https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews) | Определить, положительный отзыв или отрицательный. |
 | [CS2 Object Detection](https://universe.roboflow.com/nikimauzer-rscbx/cs2-shsmv) | Найти персонажей на кадре, обвести их рамками и определить команду (`T` или `Counter terrorist`). |
 
+
+## Файлы данных
+
+Архив `real_data_and_original_annotations.zip` содержит собранные вручную данные, исходные экспорты Label Studio и журналы источников. Архив хранится в [папке курсовой на Google Drive](https://drive.google.com/drive/folders/1OKsGrRuV0RsSuzpV58OTnGoBjWe0nWIn). Чтобы повторить расчёт согласованности, скачайте архив и распакуйте в корень локальной копии репозитория. Папки `data/` и `annotations/` восстановятся по путям, которые использует ноутбук.
+
+Исходные базовые наборы скачиваются с Kaggle и Roboflow по ссылкам из таблицы.
