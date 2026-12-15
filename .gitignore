@@ -6,3 +6,7 @@
 /annotations/
 /generated/
 __pycache__/
+
+*.pt
+*.zip
+.ipynb_checkpoints/
