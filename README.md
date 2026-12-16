@@ -16,5 +16,6 @@
 - [Данные и отчёт](https://drive.google.com/drive/folders/1OKsGrRuV0RsSuzpV58OTnGoBjWe0nWIn).
 - [Результаты](https://drive.google.com/drive/folders/1FWPa4i50tZ6uhaA54hV4ii1X_yo7WWz4).
 - [Правила разметки](docs/codebook.md), [журнал работ](docs/work_log.md), [задания для синтеза](docs/synthetic_prompts.md).
+- [FID итоговой синтетики CS2](docs/fid_cs2.md).
 - `eda/`: анализ данных и сравнение разметки.
 

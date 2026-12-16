@@ -1,0 +1,25 @@
+{
+  "fid": 175.63178790602333,
+  "n_real": 3000,
+  "n_synthetic": 3000,
+  "real_selection_seed": 61313,
+  "real_archive_count": 4857,
+  "extractor": "torch-fidelity inception-v3-compat",
+  "feature_dimension": 2048,
+  "preprocessing": "RGB uint8, native image dimensions; extractor TensorFlow-compatible bilinear resize to 299x299; (x-128)/128",
+  "device": "mps",
+  "batch_size": 16,
+  "inputs": {
+    "cs2_roboflow_v1.zip": "2126a415e91a06cc30f7eb5d0b7642494d2b093a29495f984d46cfe700cb3277",
+    "cs2_copy_3000.zip": "7639869494998c3ddcec8726cdc29453c1a7a15c269f3b35a1c26fefee4969d4"
+  },
+  "extractor_weights_sha256": "6726825d0af5f729cebd5821db510b11b1cfad8faad88a03f1befd49fb9129b2",
+  "selection_file": "image_selection.csv",
+  "versions": {
+    "torch": "2.15.0",
+    "torch-fidelity": "0.4.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0"
+  },
+  "elapsed_seconds_this_invocation": 40.77691625000443
+}
