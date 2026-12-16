@@ -1,0 +1,106 @@
+{
+  "calculated_at": "2026-12-16T15:28:36.923793+03:00",
+  "additional_50": {
+    "n": 50,
+    "agree": 50,
+    "disagree": 0,
+    "agreement_percent": 100.0,
+    "cohen_kappa": 1.0,
+    "andrey_classes": {
+      "positive": 25,
+      "negative": 25
+    },
+    "iskander_classes": {
+      "positive": 25,
+      "negative": 25
+    },
+    "confusion_matrix": {
+      "negative": {
+        "negative": 25,
+        "positive": 0,
+        "review_required": 0
+      },
+      "positive": {
+        "negative": 0,
+        "positive": 25,
+        "review_required": 0
+      },
+      "review_required": {
+        "negative": 0,
+        "positive": 0,
+        "review_required": 0
+      }
+    }
+  },
+  "original_50": {
+    "n": 50,
+    "agree": 50,
+    "disagree": 0,
+    "agreement_percent": 100.0,
+    "cohen_kappa": 1.0,
+    "andrey_classes": {
+      "positive": 25,
+      "negative": 25
+    },
+    "iskander_classes": {
+      "positive": 25,
+      "negative": 25
+    },
+    "confusion_matrix": {
+      "negative": {
+        "negative": 25,
+        "positive": 0,
+        "review_required": 0
+      },
+      "positive": {
+        "negative": 0,
+        "positive": 25,
+        "review_required": 0
+      },
+      "review_required": {
+        "negative": 0,
+        "positive": 0,
+        "review_required": 0
+      }
+    }
+  },
+  "all_100": {
+    "n": 100,
+    "agree": 100,
+    "disagree": 0,
+    "agreement_percent": 100.0,
+    "cohen_kappa": 1.0,
+    "andrey_classes": {
+      "positive": 50,
+      "negative": 50
+    },
+    "iskander_classes": {
+      "positive": 50,
+      "negative": 50
+    },
+    "confusion_matrix": {
+      "negative": {
+        "negative": 50,
+        "positive": 0,
+        "review_required": 0
+      },
+      "positive": {
+        "negative": 0,
+        "positive": 50,
+        "review_required": 0
+      },
+      "review_required": {
+        "negative": 0,
+        "positive": 0,
+        "review_required": 0
+      }
+    }
+  },
+  "old_andrey_label_changes": [],
+  "disagreement_ids": [],
+  "input_files": {
+    "imdb_extra_50_andrey.json": "ad83c27623f76368c87739e7b45450361c0b2bab422514bd151a7512eef46b0b",
+    "imdb_extra_50_iskander.json": "42d06210e06311c72032a6c4093fcc285423dd7ac30892a0bd06feca293778d4"
+  },
+  "iskander_original_source": "real_data_and_original_annotations.zip / annotations/labeled_imdb_by_iskander.json"
+}
